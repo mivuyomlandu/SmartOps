@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log*
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Arduino
+build/
+*.hex
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
